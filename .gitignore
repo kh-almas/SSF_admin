@@ -16,6 +16,7 @@ npm-debug.log
 .mongodb_data_local
 
 # personal
+.env
 config.js
 docker-push.sh
 docker-compose.yml
@@ -24,4 +25,4 @@ security
 marketing
 
 # VSCode settings
-config.bat
+.vscode/
